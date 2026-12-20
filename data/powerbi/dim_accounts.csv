@@ -1,0 +1,481 @@
+account_id,account_name,industry,segment,region,initial_plan_id,owner_rep_id,cohort_month,cohort_quarter,payment_terms_days,credit_risk_tier
+ACC-0001,Logistics Corp 0001,Logistics,Enterprise,West,PLN-ENT,REP-06,2024-07,2024-Q3,30,Low
+ACC-0002,Manufacturing Corp 0002,Manufacturing,Mid-Market,East,PLN-GRW,REP-07,2025-02,2025-Q1,30,Low
+ACC-0003,Manufacturing Corp 0003,Manufacturing,Mid-Market,South,PLN-GRW,REP-02,2024-09,2024-Q3,60,Low
+ACC-0004,Telecom Corp 0004,Telecom,Mid-Market,North,PLN-GRW,REP-03,2025-12,2025-Q4,15,Medium
+ACC-0005,Logistics Corp 0005,Logistics,SMB,East,PLN-STR,REP-07,2025-12,2025-Q4,45,Medium
+ACC-0006,Manufacturing Corp 0006,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2025-02,2025-Q1,45,Low
+ACC-0007,Logistics Corp 0007,Logistics,Mid-Market,West,PLN-GRW,REP-01,2026-01,2026-Q1,60,High
+ACC-0008,Manufacturing Corp 0008,Manufacturing,Mid-Market,West,PLN-GRW,REP-08,2025-01,2025-Q1,30,Low
+ACC-0009,Manufacturing Corp 0009,Manufacturing,Mid-Market,South,PLN-GRW,REP-02,2025-07,2025-Q3,60,High
+ACC-0010,BFSI Corp 0010,BFSI,SMB,East,PLN-STR,REP-07,2025-04,2025-Q2,15,Medium
+ACC-0011,Manufacturing Corp 0011,Manufacturing,Enterprise,West,PLN-ENT,REP-08,2024-09,2024-Q3,30,Low
+ACC-0012,Logistics Corp 0012,Logistics,Enterprise,South,PLN-ENT,REP-04,2026-01,2026-Q1,30,Low
+ACC-0013,Healthcare Corp 0013,Healthcare,SMB,West,PLN-STR,REP-01,2025-05,2025-Q2,15,Low
+ACC-0014,Manufacturing Corp 0014,Manufacturing,Mid-Market,East,PLN-GRW,REP-07,2026-02,2026-Q1,30,Low
+ACC-0015,BFSI Corp 0015,BFSI,SMB,West,PLN-STR,REP-06,2026-02,2026-Q1,30,Low
+ACC-0016,BFSI Corp 0016,BFSI,Strategic,West,PLN-PLT,REP-08,2025-08,2025-Q3,45,Medium
+ACC-0017,Manufacturing Corp 0017,Manufacturing,Strategic,West,PLN-PLT,REP-08,2026-04,2026-Q2,30,Low
+ACC-0018,BFSI Corp 0018,BFSI,Mid-Market,North,PLN-GRW,REP-05,2024-12,2024-Q4,30,Low
+ACC-0019,BFSI Corp 0019,BFSI,Mid-Market,North,PLN-GRW,REP-05,2026-04,2026-Q2,30,Medium
+ACC-0020,Healthcare Corp 0020,Healthcare,Strategic,North,PLN-PLT,REP-03,2025-10,2025-Q4,45,Low
+ACC-0021,Healthcare Corp 0021,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2024-10,2024-Q4,15,Low
+ACC-0022,Manufacturing Corp 0022,Manufacturing,Mid-Market,South,PLN-GRW,REP-02,2025-10,2025-Q4,30,Low
+ACC-0023,Manufacturing Corp 0023,Manufacturing,Enterprise,West,PLN-ENT,REP-08,2025-11,2025-Q4,30,Low
+ACC-0024,Healthcare Corp 0024,Healthcare,Mid-Market,East,PLN-GRW,REP-07,2024-09,2024-Q3,30,Medium
+ACC-0025,Manufacturing Corp 0025,Manufacturing,Strategic,North,PLN-PLT,REP-05,2025-06,2025-Q2,30,Low
+ACC-0026,Manufacturing Corp 0026,Manufacturing,Mid-Market,North,PLN-GRW,REP-03,2026-06,2026-Q2,60,Low
+ACC-0027,BFSI Corp 0027,BFSI,SMB,South,PLN-STR,REP-02,2025-05,2025-Q2,30,Low
+ACC-0028,Healthcare Corp 0028,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-11,2025-Q4,60,Low
+ACC-0029,Logistics Corp 0029,Logistics,Strategic,West,PLN-PLT,REP-08,2026-06,2026-Q2,30,Low
+ACC-0030,Telecom Corp 0030,Telecom,Mid-Market,East,PLN-GRW,REP-07,2025-04,2025-Q2,15,Low
+ACC-0031,Healthcare Corp 0031,Healthcare,Mid-Market,West,PLN-GRW,REP-08,2024-09,2024-Q3,45,High
+ACC-0032,Retail Corp 0032,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-05,2025-09,2025-Q3,30,Low
+ACC-0033,Healthcare Corp 0033,Healthcare,Enterprise,North,PLN-ENT,REP-03,2026-04,2026-Q2,60,Low
+ACC-0034,Healthcare Corp 0034,Healthcare,SMB,West,PLN-STR,REP-06,2026-05,2026-Q2,45,Low
+ACC-0035,BFSI Corp 0035,BFSI,SMB,North,PLN-STR,REP-05,2025-07,2025-Q3,45,Low
+ACC-0036,Logistics Corp 0036,Logistics,Mid-Market,South,PLN-GRW,REP-04,2025-03,2025-Q1,30,Low
+ACC-0037,Manufacturing Corp 0037,Manufacturing,Mid-Market,East,PLN-GRW,REP-07,2025-02,2025-Q1,30,Low
+ACC-0038,Logistics Corp 0038,Logistics,SMB,West,PLN-STR,REP-06,2024-11,2024-Q4,30,Low
+ACC-0039,Logistics Corp 0039,Logistics,SMB,East,PLN-STR,REP-07,2026-01,2026-Q1,30,Low
+ACC-0040,Logistics Corp 0040,Logistics,SMB,South,PLN-STR,REP-02,2025-05,2025-Q2,30,Medium
+ACC-0041,Logistics Corp 0041,Logistics,SMB,North,PLN-STR,REP-05,2025-02,2025-Q1,30,Low
+ACC-0042,Telecom Corp 0042,Telecom,Mid-Market,West,PLN-GRW,REP-06,2026-06,2026-Q2,30,Medium
+ACC-0043,Manufacturing Corp 0043,Manufacturing,Mid-Market,North,PLN-GRW,REP-05,2024-11,2024-Q4,15,Low
+ACC-0044,Manufacturing Corp 0044,Manufacturing,Enterprise,West,PLN-ENT,REP-06,2024-09,2024-Q3,30,Low
+ACC-0045,Healthcare Corp 0045,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-01,2025-Q1,30,Medium
+ACC-0046,Manufacturing Corp 0046,Manufacturing,SMB,West,PLN-STR,REP-01,2025-04,2025-Q2,45,Low
+ACC-0047,Healthcare Corp 0047,Healthcare,Enterprise,South,PLN-ENT,REP-04,2024-11,2024-Q4,15,Low
+ACC-0048,Telecom Corp 0048,Telecom,Mid-Market,South,PLN-GRW,REP-02,2025-05,2025-Q2,30,Low
+ACC-0049,Healthcare Corp 0049,Healthcare,SMB,North,PLN-STR,REP-05,2026-02,2026-Q1,60,High
+ACC-0050,Retail Corp 0050,Retail & E-Com,SMB,North,PLN-STR,REP-03,2025-09,2025-Q3,15,Low
+ACC-0051,Logistics Corp 0051,Logistics,Enterprise,East,PLN-ENT,REP-07,2024-08,2024-Q3,45,Low
+ACC-0052,Manufacturing Corp 0052,Manufacturing,SMB,West,PLN-STR,REP-08,2026-06,2026-Q2,30,High
+ACC-0053,Manufacturing Corp 0053,Manufacturing,Strategic,North,PLN-PLT,REP-05,2025-05,2025-Q2,45,Low
+ACC-0054,Telecom Corp 0054,Telecom,Mid-Market,West,PLN-GRW,REP-06,2026-06,2026-Q2,45,Medium
+ACC-0055,Healthcare Corp 0055,Healthcare,Strategic,North,PLN-PLT,REP-05,2025-03,2025-Q1,45,Medium
+ACC-0056,Retail Corp 0056,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2025-10,2025-Q4,30,Low
+ACC-0057,Logistics Corp 0057,Logistics,Strategic,South,PLN-PLT,REP-02,2025-03,2025-Q1,30,Low
+ACC-0058,BFSI Corp 0058,BFSI,Enterprise,West,PLN-ENT,REP-01,2025-03,2025-Q1,60,Medium
+ACC-0059,Manufacturing Corp 0059,Manufacturing,Mid-Market,North,PLN-GRW,REP-03,2026-04,2026-Q2,60,Medium
+ACC-0060,Telecom Corp 0060,Telecom,SMB,North,PLN-STR,REP-05,2025-01,2025-Q1,30,Low
+ACC-0061,BFSI Corp 0061,BFSI,SMB,South,PLN-STR,REP-04,2025-08,2025-Q3,60,Medium
+ACC-0062,Healthcare Corp 0062,Healthcare,Enterprise,East,PLN-ENT,REP-07,2026-01,2026-Q1,30,Low
+ACC-0063,Healthcare Corp 0063,Healthcare,Mid-Market,South,PLN-GRW,REP-02,2024-11,2024-Q4,30,Low
+ACC-0064,Telecom Corp 0064,Telecom,Mid-Market,North,PLN-GRW,REP-03,2026-02,2026-Q1,45,Medium
+ACC-0065,Healthcare Corp 0065,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-09,2025-Q3,15,Low
+ACC-0066,Logistics Corp 0066,Logistics,Mid-Market,West,PLN-GRW,REP-06,2025-12,2025-Q4,30,Medium
+ACC-0067,Manufacturing Corp 0067,Manufacturing,Mid-Market,East,PLN-GRW,REP-07,2025-07,2025-Q3,45,Medium
+ACC-0068,Manufacturing Corp 0068,Manufacturing,Mid-Market,West,PLN-GRW,REP-08,2025-11,2025-Q4,45,Low
+ACC-0069,Telecom Corp 0069,Telecom,Mid-Market,North,PLN-GRW,REP-05,2024-07,2024-Q3,60,Low
+ACC-0070,Retail Corp 0070,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-01,2025-07,2025-Q3,30,Low
+ACC-0071,BFSI Corp 0071,BFSI,Mid-Market,East,PLN-GRW,REP-07,2026-06,2026-Q2,30,Low
+ACC-0072,Manufacturing Corp 0072,Manufacturing,SMB,West,PLN-STR,REP-08,2026-04,2026-Q2,60,Low
+ACC-0073,Manufacturing Corp 0073,Manufacturing,Enterprise,West,PLN-ENT,REP-08,2025-01,2025-Q1,45,Medium
+ACC-0074,Manufacturing Corp 0074,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2025-03,2025-Q1,15,Low
+ACC-0075,BFSI Corp 0075,BFSI,Mid-Market,North,PLN-GRW,REP-05,2025-09,2025-Q3,30,Low
+ACC-0076,Retail Corp 0076,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2025-03,2025-Q1,30,Low
+ACC-0077,Healthcare Corp 0077,Healthcare,SMB,West,PLN-STR,REP-08,2024-08,2024-Q3,15,Medium
+ACC-0078,BFSI Corp 0078,BFSI,SMB,West,PLN-STR,REP-06,2026-02,2026-Q1,30,Low
+ACC-0079,Manufacturing Corp 0079,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2025-10,2025-Q4,30,Medium
+ACC-0080,BFSI Corp 0080,BFSI,SMB,West,PLN-STR,REP-06,2025-06,2025-Q2,30,Low
+ACC-0081,Manufacturing Corp 0081,Manufacturing,Mid-Market,North,PLN-GRW,REP-03,2026-02,2026-Q1,60,Medium
+ACC-0082,Telecom Corp 0082,Telecom,Enterprise,South,PLN-ENT,REP-04,2025-01,2025-Q1,30,Low
+ACC-0083,Logistics Corp 0083,Logistics,Mid-Market,East,PLN-GRW,REP-07,2024-07,2024-Q3,60,Low
+ACC-0084,Logistics Corp 0084,Logistics,Mid-Market,South,PLN-GRW,REP-02,2025-02,2025-Q1,15,High
+ACC-0085,Healthcare Corp 0085,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2026-03,2026-Q1,30,Medium
+ACC-0086,Retail Corp 0086,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2025-09,2025-Q3,45,Low
+ACC-0087,Retail Corp 0087,Retail & E-Com,Enterprise,East,PLN-ENT,REP-07,2026-01,2026-Q1,30,Low
+ACC-0088,Manufacturing Corp 0088,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2024-08,2024-Q3,30,Low
+ACC-0089,Retail Corp 0089,Retail & E-Com,SMB,West,PLN-STR,REP-06,2026-06,2026-Q2,30,Low
+ACC-0090,Telecom Corp 0090,Telecom,Mid-Market,West,PLN-GRW,REP-08,2026-05,2026-Q2,30,Low
+ACC-0091,Healthcare Corp 0091,Healthcare,Mid-Market,East,PLN-GRW,REP-07,2026-03,2026-Q1,30,Medium
+ACC-0092,Retail Corp 0092,Retail & E-Com,Strategic,South,PLN-PLT,REP-04,2026-01,2026-Q1,30,Low
+ACC-0093,BFSI Corp 0093,BFSI,Enterprise,South,PLN-ENT,REP-02,2024-08,2024-Q3,15,High
+ACC-0094,Healthcare Corp 0094,Healthcare,SMB,South,PLN-STR,REP-02,2024-11,2024-Q4,45,Medium
+ACC-0095,Logistics Corp 0095,Logistics,SMB,South,PLN-STR,REP-02,2025-09,2025-Q3,30,Low
+ACC-0096,Telecom Corp 0096,Telecom,Mid-Market,West,PLN-GRW,REP-06,2024-10,2024-Q4,30,Medium
+ACC-0097,Telecom Corp 0097,Telecom,Mid-Market,West,PLN-GRW,REP-08,2025-06,2025-Q2,30,Low
+ACC-0098,Retail Corp 0098,Retail & E-Com,Enterprise,East,PLN-ENT,REP-07,2025-05,2025-Q2,30,High
+ACC-0099,Retail Corp 0099,Retail & E-Com,Enterprise,South,PLN-ENT,REP-04,2025-05,2025-Q2,60,Medium
+ACC-0100,Telecom Corp 0100,Telecom,Mid-Market,North,PLN-GRW,REP-03,2025-01,2025-Q1,60,Medium
+ACC-0101,Logistics Corp 0101,Logistics,Enterprise,South,PLN-ENT,REP-02,2024-07,2024-Q3,30,Low
+ACC-0102,Manufacturing Corp 0102,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2025-02,2025-Q1,60,Low
+ACC-0103,Telecom Corp 0103,Telecom,Mid-Market,South,PLN-GRW,REP-04,2025-02,2025-Q1,30,Low
+ACC-0104,Manufacturing Corp 0104,Manufacturing,Mid-Market,South,PLN-GRW,REP-04,2025-03,2025-Q1,15,Low
+ACC-0105,BFSI Corp 0105,BFSI,Enterprise,South,PLN-ENT,REP-04,2025-01,2025-Q1,15,Low
+ACC-0106,BFSI Corp 0106,BFSI,SMB,East,PLN-STR,REP-07,2025-12,2025-Q4,45,Medium
+ACC-0107,Retail Corp 0107,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-08,2026-05,2026-Q2,30,Low
+ACC-0108,Retail Corp 0108,Retail & E-Com,SMB,South,PLN-STR,REP-04,2026-06,2026-Q2,30,High
+ACC-0109,BFSI Corp 0109,BFSI,SMB,East,PLN-STR,REP-07,2024-07,2024-Q3,30,Low
+ACC-0110,BFSI Corp 0110,BFSI,SMB,South,PLN-STR,REP-02,2024-07,2024-Q3,30,Medium
+ACC-0111,Healthcare Corp 0111,Healthcare,Enterprise,West,PLN-ENT,REP-06,2026-03,2026-Q1,30,Low
+ACC-0112,Healthcare Corp 0112,Healthcare,SMB,South,PLN-STR,REP-04,2024-11,2024-Q4,15,Low
+ACC-0113,Telecom Corp 0113,Telecom,SMB,West,PLN-STR,REP-01,2024-10,2024-Q4,30,Medium
+ACC-0114,BFSI Corp 0114,BFSI,Mid-Market,North,PLN-GRW,REP-05,2025-12,2025-Q4,45,Medium
+ACC-0115,Healthcare Corp 0115,Healthcare,Mid-Market,South,PLN-GRW,REP-04,2026-02,2026-Q1,45,Medium
+ACC-0116,Retail Corp 0116,Retail & E-Com,SMB,North,PLN-STR,REP-03,2024-12,2024-Q4,45,Medium
+ACC-0117,Manufacturing Corp 0117,Manufacturing,Enterprise,West,PLN-ENT,REP-01,2025-08,2025-Q3,30,Low
+ACC-0118,Logistics Corp 0118,Logistics,Strategic,North,PLN-PLT,REP-05,2025-03,2025-Q1,15,Low
+ACC-0119,Telecom Corp 0119,Telecom,Enterprise,West,PLN-ENT,REP-01,2026-02,2026-Q1,15,Low
+ACC-0120,Manufacturing Corp 0120,Manufacturing,Mid-Market,West,PLN-GRW,REP-06,2025-09,2025-Q3,15,Low
+ACC-0121,Logistics Corp 0121,Logistics,Enterprise,East,PLN-ENT,REP-07,2025-10,2025-Q4,45,Low
+ACC-0122,Healthcare Corp 0122,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2025-07,2025-Q3,60,Medium
+ACC-0123,BFSI Corp 0123,BFSI,Enterprise,North,PLN-ENT,REP-03,2026-04,2026-Q2,15,Low
+ACC-0124,Telecom Corp 0124,Telecom,Mid-Market,North,PLN-GRW,REP-03,2026-06,2026-Q2,15,Low
+ACC-0125,Logistics Corp 0125,Logistics,SMB,South,PLN-STR,REP-04,2024-08,2024-Q3,30,Low
+ACC-0126,Healthcare Corp 0126,Healthcare,Enterprise,West,PLN-ENT,REP-08,2025-02,2025-Q1,45,Medium
+ACC-0127,BFSI Corp 0127,BFSI,Enterprise,North,PLN-ENT,REP-03,2025-07,2025-Q3,30,Medium
+ACC-0128,Logistics Corp 0128,Logistics,SMB,South,PLN-STR,REP-04,2026-03,2026-Q1,30,Low
+ACC-0129,Healthcare Corp 0129,Healthcare,Strategic,South,PLN-PLT,REP-02,2024-09,2024-Q3,45,High
+ACC-0130,Retail Corp 0130,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2025-12,2025-Q4,30,Medium
+ACC-0131,BFSI Corp 0131,BFSI,SMB,South,PLN-STR,REP-04,2026-05,2026-Q2,30,High
+ACC-0132,Telecom Corp 0132,Telecom,SMB,South,PLN-STR,REP-04,2025-07,2025-Q3,30,Medium
+ACC-0133,Telecom Corp 0133,Telecom,Mid-Market,East,PLN-GRW,REP-07,2025-02,2025-Q1,30,Low
+ACC-0134,Healthcare Corp 0134,Healthcare,Enterprise,South,PLN-ENT,REP-02,2025-06,2025-Q2,60,Medium
+ACC-0135,Logistics Corp 0135,Logistics,Enterprise,South,PLN-ENT,REP-04,2025-07,2025-Q3,30,Low
+ACC-0136,Healthcare Corp 0136,Healthcare,Mid-Market,West,PLN-GRW,REP-06,2026-04,2026-Q2,45,Medium
+ACC-0137,Manufacturing Corp 0137,Manufacturing,Mid-Market,South,PLN-GRW,REP-04,2024-07,2024-Q3,30,High
+ACC-0138,Manufacturing Corp 0138,Manufacturing,SMB,West,PLN-STR,REP-01,2025-12,2025-Q4,30,High
+ACC-0139,BFSI Corp 0139,BFSI,SMB,North,PLN-STR,REP-05,2024-07,2024-Q3,30,Medium
+ACC-0140,Healthcare Corp 0140,Healthcare,SMB,North,PLN-STR,REP-05,2026-01,2026-Q1,45,Medium
+ACC-0141,Telecom Corp 0141,Telecom,Mid-Market,North,PLN-GRW,REP-05,2025-01,2025-Q1,45,Medium
+ACC-0142,Healthcare Corp 0142,Healthcare,Enterprise,North,PLN-ENT,REP-03,2024-08,2024-Q3,45,Low
+ACC-0143,Healthcare Corp 0143,Healthcare,SMB,North,PLN-STR,REP-03,2024-11,2024-Q4,15,Low
+ACC-0144,Healthcare Corp 0144,Healthcare,SMB,North,PLN-STR,REP-05,2024-09,2024-Q3,30,High
+ACC-0145,Logistics Corp 0145,Logistics,Mid-Market,West,PLN-GRW,REP-06,2024-10,2024-Q4,15,Low
+ACC-0146,BFSI Corp 0146,BFSI,Enterprise,East,PLN-ENT,REP-07,2026-03,2026-Q1,15,Low
+ACC-0147,Healthcare Corp 0147,Healthcare,Enterprise,West,PLN-ENT,REP-01,2026-06,2026-Q2,15,Low
+ACC-0148,Retail Corp 0148,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-05,2025-11,2025-Q4,60,Medium
+ACC-0149,Telecom Corp 0149,Telecom,SMB,South,PLN-STR,REP-02,2026-04,2026-Q2,60,Low
+ACC-0150,Logistics Corp 0150,Logistics,Strategic,North,PLN-PLT,REP-03,2025-11,2025-Q4,30,Low
+ACC-0151,Manufacturing Corp 0151,Manufacturing,Mid-Market,South,PLN-GRW,REP-04,2025-01,2025-Q1,15,Medium
+ACC-0152,Manufacturing Corp 0152,Manufacturing,Mid-Market,South,PLN-GRW,REP-02,2025-09,2025-Q3,45,Medium
+ACC-0153,Logistics Corp 0153,Logistics,Enterprise,South,PLN-ENT,REP-04,2025-06,2025-Q2,60,Medium
+ACC-0154,Healthcare Corp 0154,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2024-10,2024-Q4,30,Medium
+ACC-0155,BFSI Corp 0155,BFSI,Mid-Market,South,PLN-GRW,REP-02,2025-08,2025-Q3,30,Low
+ACC-0156,Retail Corp 0156,Retail & E-Com,Strategic,West,PLN-PLT,REP-06,2025-06,2025-Q2,30,Low
+ACC-0157,BFSI Corp 0157,BFSI,SMB,North,PLN-STR,REP-03,2025-10,2025-Q4,15,Low
+ACC-0158,Telecom Corp 0158,Telecom,Enterprise,North,PLN-ENT,REP-03,2024-10,2024-Q4,45,High
+ACC-0159,Manufacturing Corp 0159,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2025-02,2025-Q1,30,Low
+ACC-0160,Healthcare Corp 0160,Healthcare,Strategic,North,PLN-PLT,REP-03,2024-10,2024-Q4,30,Low
+ACC-0161,Manufacturing Corp 0161,Manufacturing,SMB,West,PLN-STR,REP-01,2024-10,2024-Q4,30,Medium
+ACC-0162,Telecom Corp 0162,Telecom,Mid-Market,North,PLN-GRW,REP-03,2024-08,2024-Q3,15,Low
+ACC-0163,Retail Corp 0163,Retail & E-Com,Enterprise,South,PLN-ENT,REP-04,2025-08,2025-Q3,30,Low
+ACC-0164,BFSI Corp 0164,BFSI,Strategic,West,PLN-PLT,REP-06,2025-12,2025-Q4,60,Low
+ACC-0165,Healthcare Corp 0165,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2024-08,2024-Q3,60,Low
+ACC-0166,Logistics Corp 0166,Logistics,SMB,North,PLN-STR,REP-03,2025-11,2025-Q4,15,Low
+ACC-0167,Logistics Corp 0167,Logistics,Mid-Market,North,PLN-GRW,REP-03,2026-06,2026-Q2,30,Medium
+ACC-0168,BFSI Corp 0168,BFSI,Mid-Market,South,PLN-GRW,REP-04,2025-09,2025-Q3,30,Low
+ACC-0169,Telecom Corp 0169,Telecom,Mid-Market,West,PLN-GRW,REP-06,2025-01,2025-Q1,15,Low
+ACC-0170,Telecom Corp 0170,Telecom,Mid-Market,North,PLN-GRW,REP-05,2026-06,2026-Q2,45,Low
+ACC-0171,Manufacturing Corp 0171,Manufacturing,Strategic,South,PLN-PLT,REP-02,2026-06,2026-Q2,30,Medium
+ACC-0172,Logistics Corp 0172,Logistics,Enterprise,South,PLN-ENT,REP-04,2025-08,2025-Q3,30,Medium
+ACC-0173,BFSI Corp 0173,BFSI,Enterprise,West,PLN-ENT,REP-06,2026-02,2026-Q1,30,Medium
+ACC-0174,Manufacturing Corp 0174,Manufacturing,SMB,North,PLN-STR,REP-05,2025-03,2025-Q1,30,Medium
+ACC-0175,Telecom Corp 0175,Telecom,SMB,South,PLN-STR,REP-02,2025-05,2025-Q2,30,Low
+ACC-0176,Healthcare Corp 0176,Healthcare,Enterprise,South,PLN-ENT,REP-04,2025-08,2025-Q3,15,High
+ACC-0177,Manufacturing Corp 0177,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2025-12,2025-Q4,45,Low
+ACC-0178,Healthcare Corp 0178,Healthcare,Enterprise,North,PLN-ENT,REP-03,2025-02,2025-Q1,45,Medium
+ACC-0179,Healthcare Corp 0179,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2024-09,2024-Q3,30,Low
+ACC-0180,Retail Corp 0180,Retail & E-Com,Strategic,West,PLN-PLT,REP-08,2025-05,2025-Q2,30,Medium
+ACC-0181,BFSI Corp 0181,BFSI,Mid-Market,North,PLN-GRW,REP-05,2024-11,2024-Q4,30,Low
+ACC-0182,Telecom Corp 0182,Telecom,Mid-Market,West,PLN-GRW,REP-08,2025-05,2025-Q2,15,Low
+ACC-0183,Telecom Corp 0183,Telecom,Enterprise,South,PLN-ENT,REP-04,2025-07,2025-Q3,30,Medium
+ACC-0184,BFSI Corp 0184,BFSI,Mid-Market,West,PLN-GRW,REP-08,2026-05,2026-Q2,15,Medium
+ACC-0185,Logistics Corp 0185,Logistics,Mid-Market,West,PLN-GRW,REP-08,2024-11,2024-Q4,30,Low
+ACC-0186,Healthcare Corp 0186,Healthcare,Enterprise,West,PLN-ENT,REP-01,2025-06,2025-Q2,30,Medium
+ACC-0187,Healthcare Corp 0187,Healthcare,Enterprise,South,PLN-ENT,REP-02,2025-12,2025-Q4,30,Medium
+ACC-0188,Manufacturing Corp 0188,Manufacturing,SMB,West,PLN-STR,REP-01,2024-09,2024-Q3,30,Medium
+ACC-0189,Logistics Corp 0189,Logistics,Mid-Market,West,PLN-GRW,REP-08,2025-01,2025-Q1,15,Low
+ACC-0190,Healthcare Corp 0190,Healthcare,SMB,North,PLN-STR,REP-05,2025-10,2025-Q4,45,Low
+ACC-0191,Manufacturing Corp 0191,Manufacturing,Strategic,South,PLN-PLT,REP-02,2026-04,2026-Q2,30,High
+ACC-0192,Logistics Corp 0192,Logistics,Mid-Market,South,PLN-GRW,REP-02,2024-07,2024-Q3,15,Low
+ACC-0193,Retail Corp 0193,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-05,2025-09,2025-Q3,15,High
+ACC-0194,Logistics Corp 0194,Logistics,Mid-Market,South,PLN-GRW,REP-04,2025-05,2025-Q2,15,High
+ACC-0195,BFSI Corp 0195,BFSI,Strategic,West,PLN-PLT,REP-08,2024-11,2024-Q4,30,Low
+ACC-0196,Telecom Corp 0196,Telecom,Strategic,South,PLN-PLT,REP-02,2024-11,2024-Q4,30,Low
+ACC-0197,Healthcare Corp 0197,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-10,2025-Q4,30,Medium
+ACC-0198,BFSI Corp 0198,BFSI,Mid-Market,South,PLN-GRW,REP-04,2025-04,2025-Q2,30,Low
+ACC-0199,Retail Corp 0199,Retail & E-Com,Mid-Market,East,PLN-GRW,REP-07,2024-08,2024-Q3,30,Low
+ACC-0200,Manufacturing Corp 0200,Manufacturing,SMB,East,PLN-STR,REP-07,2026-01,2026-Q1,30,Medium
+ACC-0201,Healthcare Corp 0201,Healthcare,Enterprise,East,PLN-ENT,REP-07,2025-03,2025-Q1,60,Medium
+ACC-0202,BFSI Corp 0202,BFSI,SMB,East,PLN-STR,REP-07,2025-03,2025-Q1,60,Medium
+ACC-0203,Healthcare Corp 0203,Healthcare,Mid-Market,West,PLN-GRW,REP-08,2026-06,2026-Q2,15,Medium
+ACC-0204,Retail Corp 0204,Retail & E-Com,Strategic,West,PLN-PLT,REP-01,2025-11,2025-Q4,15,Low
+ACC-0205,Logistics Corp 0205,Logistics,Strategic,North,PLN-PLT,REP-05,2024-10,2024-Q4,30,Medium
+ACC-0206,Retail Corp 0206,Retail & E-Com,SMB,North,PLN-STR,REP-03,2026-03,2026-Q1,30,Low
+ACC-0207,Telecom Corp 0207,Telecom,Mid-Market,West,PLN-GRW,REP-08,2024-12,2024-Q4,15,Low
+ACC-0208,Logistics Corp 0208,Logistics,Enterprise,East,PLN-ENT,REP-07,2024-12,2024-Q4,30,Low
+ACC-0209,Logistics Corp 0209,Logistics,Mid-Market,West,PLN-GRW,REP-08,2025-10,2025-Q4,45,Low
+ACC-0210,Retail Corp 0210,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-08,2025-12,2025-Q4,15,Low
+ACC-0211,Telecom Corp 0211,Telecom,Mid-Market,North,PLN-GRW,REP-05,2024-08,2024-Q3,45,Low
+ACC-0212,Telecom Corp 0212,Telecom,Enterprise,South,PLN-ENT,REP-02,2024-07,2024-Q3,30,Low
+ACC-0213,Healthcare Corp 0213,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2024-07,2024-Q3,30,Low
+ACC-0214,Healthcare Corp 0214,Healthcare,SMB,South,PLN-STR,REP-04,2025-07,2025-Q3,30,Low
+ACC-0215,Telecom Corp 0215,Telecom,SMB,South,PLN-STR,REP-04,2026-06,2026-Q2,30,Low
+ACC-0216,Healthcare Corp 0216,Healthcare,SMB,South,PLN-STR,REP-02,2025-05,2025-Q2,30,Low
+ACC-0217,Logistics Corp 0217,Logistics,Enterprise,North,PLN-ENT,REP-05,2025-01,2025-Q1,45,Medium
+ACC-0218,Telecom Corp 0218,Telecom,Mid-Market,South,PLN-GRW,REP-04,2024-12,2024-Q4,30,Low
+ACC-0219,Telecom Corp 0219,Telecom,Mid-Market,South,PLN-GRW,REP-02,2026-03,2026-Q1,15,Medium
+ACC-0220,Healthcare Corp 0220,Healthcare,Mid-Market,East,PLN-GRW,REP-07,2026-01,2026-Q1,30,Low
+ACC-0221,Manufacturing Corp 0221,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2024-11,2024-Q4,45,Medium
+ACC-0222,Healthcare Corp 0222,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2024-08,2024-Q3,45,Low
+ACC-0223,Logistics Corp 0223,Logistics,Mid-Market,West,PLN-GRW,REP-06,2025-09,2025-Q3,30,Medium
+ACC-0224,Healthcare Corp 0224,Healthcare,Strategic,West,PLN-PLT,REP-01,2025-07,2025-Q3,30,Low
+ACC-0225,BFSI Corp 0225,BFSI,Enterprise,South,PLN-ENT,REP-04,2024-12,2024-Q4,30,Low
+ACC-0226,BFSI Corp 0226,BFSI,Enterprise,West,PLN-ENT,REP-08,2025-02,2025-Q1,60,Medium
+ACC-0227,Retail Corp 0227,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-01,2026-02,2026-Q1,30,Medium
+ACC-0228,Telecom Corp 0228,Telecom,Mid-Market,West,PLN-GRW,REP-06,2024-09,2024-Q3,30,Low
+ACC-0229,Logistics Corp 0229,Logistics,Enterprise,South,PLN-ENT,REP-02,2024-11,2024-Q4,15,Low
+ACC-0230,Manufacturing Corp 0230,Manufacturing,SMB,South,PLN-STR,REP-04,2025-05,2025-Q2,30,Medium
+ACC-0231,Telecom Corp 0231,Telecom,Mid-Market,North,PLN-GRW,REP-03,2024-08,2024-Q3,15,Low
+ACC-0232,Telecom Corp 0232,Telecom,SMB,East,PLN-STR,REP-07,2026-01,2026-Q1,30,Low
+ACC-0233,Healthcare Corp 0233,Healthcare,Strategic,North,PLN-PLT,REP-05,2024-07,2024-Q3,30,Low
+ACC-0234,Manufacturing Corp 0234,Manufacturing,Enterprise,North,PLN-ENT,REP-03,2025-09,2025-Q3,45,Medium
+ACC-0235,Retail Corp 0235,Retail & E-Com,SMB,South,PLN-STR,REP-02,2024-12,2024-Q4,45,Low
+ACC-0236,BFSI Corp 0236,BFSI,Enterprise,South,PLN-ENT,REP-02,2024-11,2024-Q4,30,Low
+ACC-0237,Logistics Corp 0237,Logistics,Strategic,North,PLN-PLT,REP-05,2025-04,2025-Q2,45,High
+ACC-0238,Retail Corp 0238,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2026-02,2026-Q1,30,Low
+ACC-0239,Telecom Corp 0239,Telecom,Strategic,South,PLN-PLT,REP-04,2024-09,2024-Q3,30,Low
+ACC-0240,Retail Corp 0240,Retail & E-Com,Strategic,West,PLN-PLT,REP-06,2026-02,2026-Q1,45,Low
+ACC-0241,Telecom Corp 0241,Telecom,SMB,West,PLN-STR,REP-06,2025-08,2025-Q3,30,Low
+ACC-0242,BFSI Corp 0242,BFSI,SMB,West,PLN-STR,REP-01,2024-12,2024-Q4,45,Medium
+ACC-0243,Telecom Corp 0243,Telecom,SMB,South,PLN-STR,REP-04,2026-03,2026-Q1,30,Low
+ACC-0244,Logistics Corp 0244,Logistics,SMB,West,PLN-STR,REP-08,2024-12,2024-Q4,45,Medium
+ACC-0245,Retail Corp 0245,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-03,2025-04,2025-Q2,15,Medium
+ACC-0246,BFSI Corp 0246,BFSI,Mid-Market,East,PLN-GRW,REP-07,2025-06,2025-Q2,30,Low
+ACC-0247,Telecom Corp 0247,Telecom,Enterprise,East,PLN-ENT,REP-07,2026-03,2026-Q1,60,High
+ACC-0248,BFSI Corp 0248,BFSI,Mid-Market,East,PLN-GRW,REP-07,2025-03,2025-Q1,45,Low
+ACC-0249,Telecom Corp 0249,Telecom,Enterprise,North,PLN-ENT,REP-05,2025-08,2025-Q3,15,Medium
+ACC-0250,Manufacturing Corp 0250,Manufacturing,Mid-Market,West,PLN-GRW,REP-06,2024-12,2024-Q4,45,Low
+ACC-0251,Logistics Corp 0251,Logistics,Strategic,West,PLN-PLT,REP-01,2024-11,2024-Q4,30,Medium
+ACC-0252,Healthcare Corp 0252,Healthcare,Mid-Market,West,PLN-GRW,REP-08,2026-06,2026-Q2,30,Low
+ACC-0253,BFSI Corp 0253,BFSI,Mid-Market,South,PLN-GRW,REP-02,2025-08,2025-Q3,15,Medium
+ACC-0254,Manufacturing Corp 0254,Manufacturing,SMB,South,PLN-STR,REP-04,2025-04,2025-Q2,30,Low
+ACC-0255,Telecom Corp 0255,Telecom,Mid-Market,South,PLN-GRW,REP-04,2025-11,2025-Q4,30,Low
+ACC-0256,BFSI Corp 0256,BFSI,Mid-Market,West,PLN-GRW,REP-01,2026-06,2026-Q2,45,Medium
+ACC-0257,Telecom Corp 0257,Telecom,SMB,South,PLN-STR,REP-02,2024-07,2024-Q3,15,Low
+ACC-0258,Telecom Corp 0258,Telecom,Enterprise,South,PLN-ENT,REP-04,2024-08,2024-Q3,30,Medium
+ACC-0259,Logistics Corp 0259,Logistics,Mid-Market,West,PLN-GRW,REP-08,2026-04,2026-Q2,30,Medium
+ACC-0260,Manufacturing Corp 0260,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2024-11,2024-Q4,30,Low
+ACC-0261,BFSI Corp 0261,BFSI,Strategic,South,PLN-PLT,REP-02,2025-12,2025-Q4,15,Medium
+ACC-0262,Logistics Corp 0262,Logistics,Enterprise,North,PLN-ENT,REP-05,2026-01,2026-Q1,15,Medium
+ACC-0263,Telecom Corp 0263,Telecom,Mid-Market,West,PLN-GRW,REP-08,2025-02,2025-Q1,45,High
+ACC-0264,BFSI Corp 0264,BFSI,Mid-Market,South,PLN-GRW,REP-04,2025-03,2025-Q1,30,Low
+ACC-0265,Logistics Corp 0265,Logistics,Mid-Market,North,PLN-GRW,REP-03,2025-04,2025-Q2,45,Medium
+ACC-0266,Manufacturing Corp 0266,Manufacturing,Mid-Market,North,PLN-GRW,REP-05,2024-10,2024-Q4,30,Low
+ACC-0267,BFSI Corp 0267,BFSI,SMB,South,PLN-STR,REP-04,2025-05,2025-Q2,30,Medium
+ACC-0268,Telecom Corp 0268,Telecom,SMB,West,PLN-STR,REP-01,2025-01,2025-Q1,30,Low
+ACC-0269,Healthcare Corp 0269,Healthcare,SMB,North,PLN-STR,REP-03,2024-08,2024-Q3,30,Low
+ACC-0270,Retail Corp 0270,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2026-04,2026-Q2,45,Medium
+ACC-0271,Telecom Corp 0271,Telecom,SMB,North,PLN-STR,REP-03,2025-01,2025-Q1,30,Medium
+ACC-0272,Retail Corp 0272,Retail & E-Com,SMB,East,PLN-STR,REP-07,2026-03,2026-Q1,15,Low
+ACC-0273,Telecom Corp 0273,Telecom,SMB,West,PLN-STR,REP-01,2025-07,2025-Q3,45,Medium
+ACC-0274,Logistics Corp 0274,Logistics,SMB,West,PLN-STR,REP-06,2025-12,2025-Q4,30,Low
+ACC-0275,Manufacturing Corp 0275,Manufacturing,Strategic,North,PLN-PLT,REP-05,2025-11,2025-Q4,15,Low
+ACC-0276,Logistics Corp 0276,Logistics,Mid-Market,South,PLN-GRW,REP-04,2026-03,2026-Q1,60,Low
+ACC-0277,Telecom Corp 0277,Telecom,Strategic,East,PLN-PLT,REP-07,2026-05,2026-Q2,15,High
+ACC-0278,BFSI Corp 0278,BFSI,SMB,West,PLN-STR,REP-01,2025-12,2025-Q4,45,Medium
+ACC-0279,BFSI Corp 0279,BFSI,SMB,South,PLN-STR,REP-02,2025-11,2025-Q4,60,Medium
+ACC-0280,Logistics Corp 0280,Logistics,SMB,South,PLN-STR,REP-04,2025-10,2025-Q4,30,Medium
+ACC-0281,Healthcare Corp 0281,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2025-05,2025-Q2,30,Medium
+ACC-0282,Telecom Corp 0282,Telecom,Mid-Market,South,PLN-GRW,REP-02,2025-10,2025-Q4,30,Low
+ACC-0283,Logistics Corp 0283,Logistics,SMB,North,PLN-STR,REP-03,2024-11,2024-Q4,30,Medium
+ACC-0284,Healthcare Corp 0284,Healthcare,Mid-Market,South,PLN-GRW,REP-04,2024-12,2024-Q4,15,Low
+ACC-0285,BFSI Corp 0285,BFSI,Enterprise,East,PLN-ENT,REP-07,2024-09,2024-Q3,30,Low
+ACC-0286,Logistics Corp 0286,Logistics,Enterprise,West,PLN-ENT,REP-08,2026-06,2026-Q2,30,Medium
+ACC-0287,Logistics Corp 0287,Logistics,SMB,South,PLN-STR,REP-04,2024-12,2024-Q4,30,Low
+ACC-0288,BFSI Corp 0288,BFSI,SMB,North,PLN-STR,REP-05,2026-06,2026-Q2,30,Low
+ACC-0289,Retail Corp 0289,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-08,2025-01,2025-Q1,45,Low
+ACC-0290,BFSI Corp 0290,BFSI,Strategic,North,PLN-PLT,REP-05,2024-07,2024-Q3,45,Low
+ACC-0291,Manufacturing Corp 0291,Manufacturing,Strategic,North,PLN-PLT,REP-03,2025-08,2025-Q3,45,Medium
+ACC-0292,Manufacturing Corp 0292,Manufacturing,Strategic,North,PLN-PLT,REP-03,2024-08,2024-Q3,15,Low
+ACC-0293,Logistics Corp 0293,Logistics,Mid-Market,West,PLN-GRW,REP-06,2024-11,2024-Q4,60,Medium
+ACC-0294,Telecom Corp 0294,Telecom,SMB,North,PLN-STR,REP-03,2025-02,2025-Q1,30,Low
+ACC-0295,Manufacturing Corp 0295,Manufacturing,SMB,East,PLN-STR,REP-07,2025-02,2025-Q1,30,Low
+ACC-0296,Manufacturing Corp 0296,Manufacturing,Mid-Market,North,PLN-GRW,REP-05,2026-03,2026-Q1,15,Low
+ACC-0297,Telecom Corp 0297,Telecom,Enterprise,East,PLN-ENT,REP-07,2026-04,2026-Q2,30,Medium
+ACC-0298,Healthcare Corp 0298,Healthcare,Mid-Market,West,PLN-GRW,REP-01,2025-10,2025-Q4,30,Medium
+ACC-0299,Logistics Corp 0299,Logistics,Mid-Market,West,PLN-GRW,REP-08,2026-06,2026-Q2,45,Medium
+ACC-0300,Manufacturing Corp 0300,Manufacturing,SMB,West,PLN-STR,REP-06,2025-08,2025-Q3,30,Medium
+ACC-0301,Telecom Corp 0301,Telecom,Mid-Market,North,PLN-GRW,REP-05,2025-08,2025-Q3,30,Low
+ACC-0302,Telecom Corp 0302,Telecom,Enterprise,North,PLN-ENT,REP-03,2025-05,2025-Q2,45,Low
+ACC-0303,Logistics Corp 0303,Logistics,Mid-Market,North,PLN-GRW,REP-03,2026-01,2026-Q1,30,High
+ACC-0304,Retail Corp 0304,Retail & E-Com,Enterprise,North,PLN-ENT,REP-05,2025-10,2025-Q4,15,High
+ACC-0305,Healthcare Corp 0305,Healthcare,Enterprise,South,PLN-ENT,REP-04,2026-04,2026-Q2,15,Medium
+ACC-0306,Telecom Corp 0306,Telecom,Enterprise,West,PLN-ENT,REP-01,2026-01,2026-Q1,30,Medium
+ACC-0307,Logistics Corp 0307,Logistics,Mid-Market,West,PLN-GRW,REP-01,2025-12,2025-Q4,60,Low
+ACC-0308,Retail Corp 0308,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-03,2025-04,2025-Q2,15,Low
+ACC-0309,Retail Corp 0309,Retail & E-Com,Mid-Market,North,PLN-GRW,REP-05,2025-04,2025-Q2,15,Low
+ACC-0310,Manufacturing Corp 0310,Manufacturing,Strategic,North,PLN-PLT,REP-05,2026-03,2026-Q1,45,Low
+ACC-0311,BFSI Corp 0311,BFSI,SMB,West,PLN-STR,REP-06,2025-02,2025-Q1,30,Medium
+ACC-0312,Logistics Corp 0312,Logistics,Mid-Market,West,PLN-GRW,REP-06,2024-10,2024-Q4,30,Low
+ACC-0313,Logistics Corp 0313,Logistics,Strategic,East,PLN-PLT,REP-07,2024-08,2024-Q3,45,Low
+ACC-0314,Retail Corp 0314,Retail & E-Com,Strategic,South,PLN-PLT,REP-04,2024-10,2024-Q4,60,Medium
+ACC-0315,Healthcare Corp 0315,Healthcare,Enterprise,East,PLN-ENT,REP-07,2026-06,2026-Q2,30,High
+ACC-0316,Logistics Corp 0316,Logistics,SMB,West,PLN-STR,REP-06,2025-01,2025-Q1,30,Medium
+ACC-0317,Retail Corp 0317,Retail & E-Com,Enterprise,West,PLN-ENT,REP-06,2026-04,2026-Q2,30,Medium
+ACC-0318,Healthcare Corp 0318,Healthcare,Enterprise,South,PLN-ENT,REP-04,2024-12,2024-Q4,30,Low
+ACC-0319,Telecom Corp 0319,Telecom,SMB,South,PLN-STR,REP-02,2024-12,2024-Q4,15,Low
+ACC-0320,Telecom Corp 0320,Telecom,Mid-Market,West,PLN-GRW,REP-08,2024-08,2024-Q3,30,Low
+ACC-0321,Retail Corp 0321,Retail & E-Com,Enterprise,North,PLN-ENT,REP-05,2024-12,2024-Q4,15,Low
+ACC-0322,Logistics Corp 0322,Logistics,SMB,South,PLN-STR,REP-02,2024-09,2024-Q3,30,Low
+ACC-0323,BFSI Corp 0323,BFSI,Mid-Market,North,PLN-GRW,REP-03,2025-11,2025-Q4,30,High
+ACC-0324,Logistics Corp 0324,Logistics,Mid-Market,East,PLN-GRW,REP-07,2026-05,2026-Q2,30,Medium
+ACC-0325,Manufacturing Corp 0325,Manufacturing,Enterprise,East,PLN-ENT,REP-07,2024-09,2024-Q3,30,Medium
+ACC-0326,Logistics Corp 0326,Logistics,Mid-Market,West,PLN-GRW,REP-06,2026-02,2026-Q1,30,Medium
+ACC-0327,Healthcare Corp 0327,Healthcare,Mid-Market,South,PLN-GRW,REP-02,2025-02,2025-Q1,45,Low
+ACC-0328,BFSI Corp 0328,BFSI,Enterprise,West,PLN-ENT,REP-06,2025-12,2025-Q4,30,High
+ACC-0329,Logistics Corp 0329,Logistics,Mid-Market,North,PLN-GRW,REP-05,2025-01,2025-Q1,30,Low
+ACC-0330,BFSI Corp 0330,BFSI,Strategic,West,PLN-PLT,REP-06,2024-09,2024-Q3,30,Low
+ACC-0331,Manufacturing Corp 0331,Manufacturing,Mid-Market,North,PLN-GRW,REP-05,2025-01,2025-Q1,30,Low
+ACC-0332,Manufacturing Corp 0332,Manufacturing,Enterprise,West,PLN-ENT,REP-01,2025-10,2025-Q4,60,Low
+ACC-0333,Logistics Corp 0333,Logistics,Mid-Market,West,PLN-GRW,REP-01,2026-04,2026-Q2,30,High
+ACC-0334,Healthcare Corp 0334,Healthcare,Enterprise,East,PLN-ENT,REP-07,2024-09,2024-Q3,45,Low
+ACC-0335,Telecom Corp 0335,Telecom,Mid-Market,North,PLN-GRW,REP-03,2025-03,2025-Q1,15,High
+ACC-0336,Telecom Corp 0336,Telecom,Enterprise,South,PLN-ENT,REP-02,2024-12,2024-Q4,60,High
+ACC-0337,Manufacturing Corp 0337,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2024-11,2024-Q4,30,Medium
+ACC-0338,Healthcare Corp 0338,Healthcare,Mid-Market,North,PLN-GRW,REP-03,2025-03,2025-Q1,60,Medium
+ACC-0339,Healthcare Corp 0339,Healthcare,Mid-Market,East,PLN-GRW,REP-07,2024-07,2024-Q3,15,Medium
+ACC-0340,Healthcare Corp 0340,Healthcare,SMB,West,PLN-STR,REP-01,2025-12,2025-Q4,45,Low
+ACC-0341,Manufacturing Corp 0341,Manufacturing,SMB,South,PLN-STR,REP-04,2026-06,2026-Q2,30,Low
+ACC-0342,BFSI Corp 0342,BFSI,SMB,North,PLN-STR,REP-03,2025-09,2025-Q3,30,Low
+ACC-0343,Healthcare Corp 0343,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-02,2025-Q1,30,Low
+ACC-0344,BFSI Corp 0344,BFSI,SMB,North,PLN-STR,REP-03,2026-02,2026-Q1,30,High
+ACC-0345,Retail Corp 0345,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2025-01,2025-Q1,30,Medium
+ACC-0346,Telecom Corp 0346,Telecom,SMB,North,PLN-STR,REP-05,2025-08,2025-Q3,30,Low
+ACC-0347,Retail Corp 0347,Retail & E-Com,SMB,South,PLN-STR,REP-04,2024-11,2024-Q4,15,Medium
+ACC-0348,Healthcare Corp 0348,Healthcare,Strategic,South,PLN-PLT,REP-02,2025-08,2025-Q3,30,Low
+ACC-0349,Healthcare Corp 0349,Healthcare,Strategic,West,PLN-PLT,REP-06,2024-09,2024-Q3,30,High
+ACC-0350,Retail Corp 0350,Retail & E-Com,Enterprise,North,PLN-ENT,REP-03,2026-03,2026-Q1,30,High
+ACC-0351,Telecom Corp 0351,Telecom,Mid-Market,South,PLN-GRW,REP-02,2026-01,2026-Q1,30,Low
+ACC-0352,BFSI Corp 0352,BFSI,Mid-Market,East,PLN-GRW,REP-07,2026-05,2026-Q2,30,Low
+ACC-0353,Telecom Corp 0353,Telecom,SMB,South,PLN-STR,REP-02,2025-01,2025-Q1,30,Medium
+ACC-0354,Logistics Corp 0354,Logistics,SMB,North,PLN-STR,REP-05,2025-10,2025-Q4,30,High
+ACC-0355,BFSI Corp 0355,BFSI,Enterprise,South,PLN-ENT,REP-04,2025-08,2025-Q3,60,High
+ACC-0356,Telecom Corp 0356,Telecom,SMB,West,PLN-STR,REP-06,2025-10,2025-Q4,30,Low
+ACC-0357,Logistics Corp 0357,Logistics,SMB,South,PLN-STR,REP-04,2025-10,2025-Q4,15,Medium
+ACC-0358,Manufacturing Corp 0358,Manufacturing,Mid-Market,West,PLN-GRW,REP-06,2026-03,2026-Q1,45,Low
+ACC-0359,Logistics Corp 0359,Logistics,Strategic,North,PLN-PLT,REP-03,2025-05,2025-Q2,15,Medium
+ACC-0360,Healthcare Corp 0360,Healthcare,SMB,West,PLN-STR,REP-08,2025-07,2025-Q3,60,Low
+ACC-0361,Telecom Corp 0361,Telecom,Mid-Market,South,PLN-GRW,REP-04,2026-01,2026-Q1,30,High
+ACC-0362,Manufacturing Corp 0362,Manufacturing,Mid-Market,North,PLN-GRW,REP-03,2026-02,2026-Q1,60,Low
+ACC-0363,BFSI Corp 0363,BFSI,SMB,North,PLN-STR,REP-05,2025-04,2025-Q2,30,High
+ACC-0364,Manufacturing Corp 0364,Manufacturing,Mid-Market,West,PLN-GRW,REP-06,2026-01,2026-Q1,45,Medium
+ACC-0365,Retail Corp 0365,Retail & E-Com,SMB,East,PLN-STR,REP-07,2024-12,2024-Q4,30,Low
+ACC-0366,Retail Corp 0366,Retail & E-Com,Mid-Market,West,PLN-GRW,REP-06,2026-02,2026-Q1,30,Medium
+ACC-0367,Telecom Corp 0367,Telecom,SMB,West,PLN-STR,REP-01,2024-12,2024-Q4,60,Medium
+ACC-0368,Retail Corp 0368,Retail & E-Com,SMB,North,PLN-STR,REP-05,2026-03,2026-Q1,45,Medium
+ACC-0369,Telecom Corp 0369,Telecom,Enterprise,North,PLN-ENT,REP-03,2024-09,2024-Q3,60,Low
+ACC-0370,BFSI Corp 0370,BFSI,SMB,North,PLN-STR,REP-03,2024-10,2024-Q4,15,High
+ACC-0371,BFSI Corp 0371,BFSI,SMB,West,PLN-STR,REP-08,2025-11,2025-Q4,60,Low
+ACC-0372,Healthcare Corp 0372,Healthcare,Strategic,South,PLN-PLT,REP-02,2024-08,2024-Q3,45,Low
+ACC-0373,Healthcare Corp 0373,Healthcare,SMB,South,PLN-STR,REP-04,2025-09,2025-Q3,30,Medium
+ACC-0374,BFSI Corp 0374,BFSI,Enterprise,South,PLN-ENT,REP-02,2024-07,2024-Q3,60,Medium
+ACC-0375,Telecom Corp 0375,Telecom,Mid-Market,North,PLN-GRW,REP-03,2025-11,2025-Q4,45,Medium
+ACC-0376,Retail Corp 0376,Retail & E-Com,Strategic,North,PLN-PLT,REP-05,2025-08,2025-Q3,15,Medium
+ACC-0377,Telecom Corp 0377,Telecom,Mid-Market,West,PLN-GRW,REP-08,2025-06,2025-Q2,45,Medium
+ACC-0378,Logistics Corp 0378,Logistics,Enterprise,East,PLN-ENT,REP-07,2024-12,2024-Q4,30,High
+ACC-0379,Manufacturing Corp 0379,Manufacturing,SMB,East,PLN-STR,REP-07,2026-03,2026-Q1,60,High
+ACC-0380,BFSI Corp 0380,BFSI,SMB,West,PLN-STR,REP-08,2026-03,2026-Q1,30,High
+ACC-0381,Retail Corp 0381,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2026-05,2026-Q2,45,Low
+ACC-0382,Healthcare Corp 0382,Healthcare,Enterprise,West,PLN-ENT,REP-08,2024-12,2024-Q4,30,Low
+ACC-0383,Healthcare Corp 0383,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2026-04,2026-Q2,30,Medium
+ACC-0384,Retail Corp 0384,Retail & E-Com,Enterprise,South,PLN-ENT,REP-02,2024-07,2024-Q3,30,Medium
+ACC-0385,BFSI Corp 0385,BFSI,Mid-Market,West,PLN-GRW,REP-06,2025-05,2025-Q2,45,Low
+ACC-0386,BFSI Corp 0386,BFSI,Enterprise,South,PLN-ENT,REP-02,2025-11,2025-Q4,30,Low
+ACC-0387,Telecom Corp 0387,Telecom,Strategic,East,PLN-PLT,REP-07,2025-02,2025-Q1,30,Medium
+ACC-0388,Logistics Corp 0388,Logistics,Enterprise,West,PLN-ENT,REP-06,2026-02,2026-Q1,30,Medium
+ACC-0389,Manufacturing Corp 0389,Manufacturing,Enterprise,North,PLN-ENT,REP-05,2025-12,2025-Q4,60,Low
+ACC-0390,Retail Corp 0390,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2025-03,2025-Q1,60,Low
+ACC-0391,BFSI Corp 0391,BFSI,Enterprise,North,PLN-ENT,REP-03,2025-02,2025-Q1,30,High
+ACC-0392,Retail Corp 0392,Retail & E-Com,Enterprise,North,PLN-ENT,REP-03,2025-08,2025-Q3,45,Medium
+ACC-0393,BFSI Corp 0393,BFSI,Enterprise,North,PLN-ENT,REP-03,2024-11,2024-Q4,30,Low
+ACC-0394,Healthcare Corp 0394,Healthcare,Mid-Market,West,PLN-GRW,REP-01,2026-06,2026-Q2,45,Low
+ACC-0395,Retail Corp 0395,Retail & E-Com,Enterprise,East,PLN-ENT,REP-07,2025-02,2025-Q1,15,Medium
+ACC-0396,Manufacturing Corp 0396,Manufacturing,SMB,South,PLN-STR,REP-04,2024-07,2024-Q3,30,Low
+ACC-0397,Healthcare Corp 0397,Healthcare,SMB,South,PLN-STR,REP-04,2025-07,2025-Q3,30,Low
+ACC-0398,Healthcare Corp 0398,Healthcare,Mid-Market,West,PLN-GRW,REP-01,2024-10,2024-Q4,15,Medium
+ACC-0399,BFSI Corp 0399,BFSI,SMB,East,PLN-STR,REP-07,2025-05,2025-Q2,60,Medium
+ACC-0400,Retail Corp 0400,Retail & E-Com,Enterprise,West,PLN-ENT,REP-01,2025-01,2025-Q1,30,Low
+ACC-0401,Logistics Corp 0401,Logistics,SMB,West,PLN-STR,REP-01,2026-05,2026-Q2,60,Low
+ACC-0402,BFSI Corp 0402,BFSI,Enterprise,South,PLN-ENT,REP-02,2025-10,2025-Q4,30,Low
+ACC-0403,Manufacturing Corp 0403,Manufacturing,Enterprise,North,PLN-ENT,REP-05,2025-12,2025-Q4,30,Low
+ACC-0404,Telecom Corp 0404,Telecom,Enterprise,East,PLN-ENT,REP-07,2025-01,2025-Q1,60,Low
+ACC-0405,Manufacturing Corp 0405,Manufacturing,SMB,East,PLN-STR,REP-07,2025-03,2025-Q1,30,Medium
+ACC-0406,Logistics Corp 0406,Logistics,Mid-Market,East,PLN-GRW,REP-07,2026-01,2026-Q1,30,Low
+ACC-0407,Logistics Corp 0407,Logistics,Mid-Market,West,PLN-GRW,REP-01,2025-11,2025-Q4,30,Medium
+ACC-0408,Manufacturing Corp 0408,Manufacturing,Enterprise,West,PLN-ENT,REP-01,2026-04,2026-Q2,60,Medium
+ACC-0409,Telecom Corp 0409,Telecom,Mid-Market,West,PLN-GRW,REP-06,2025-04,2025-Q2,45,Low
+ACC-0410,Retail Corp 0410,Retail & E-Com,Mid-Market,East,PLN-GRW,REP-07,2026-03,2026-Q1,30,Medium
+ACC-0411,Logistics Corp 0411,Logistics,Enterprise,West,PLN-ENT,REP-06,2026-05,2026-Q2,30,Low
+ACC-0412,Manufacturing Corp 0412,Manufacturing,Strategic,North,PLN-PLT,REP-05,2024-11,2024-Q4,30,Medium
+ACC-0413,Healthcare Corp 0413,Healthcare,Strategic,West,PLN-PLT,REP-01,2025-02,2025-Q1,45,Low
+ACC-0414,Telecom Corp 0414,Telecom,SMB,North,PLN-STR,REP-05,2025-03,2025-Q1,45,Low
+ACC-0415,Telecom Corp 0415,Telecom,Enterprise,South,PLN-ENT,REP-04,2025-12,2025-Q4,15,Low
+ACC-0416,BFSI Corp 0416,BFSI,SMB,South,PLN-STR,REP-02,2026-06,2026-Q2,60,Low
+ACC-0417,Retail Corp 0417,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2026-05,2026-Q2,60,Low
+ACC-0418,Retail Corp 0418,Retail & E-Com,SMB,North,PLN-STR,REP-03,2024-11,2024-Q4,30,Low
+ACC-0419,Logistics Corp 0419,Logistics,Strategic,East,PLN-PLT,REP-07,2025-07,2025-Q3,30,Low
+ACC-0420,Telecom Corp 0420,Telecom,Enterprise,West,PLN-ENT,REP-06,2026-06,2026-Q2,30,Low
+ACC-0421,Logistics Corp 0421,Logistics,Enterprise,South,PLN-ENT,REP-02,2025-12,2025-Q4,30,High
+ACC-0422,Retail Corp 0422,Retail & E-Com,Strategic,South,PLN-PLT,REP-02,2025-08,2025-Q3,15,Low
+ACC-0423,BFSI Corp 0423,BFSI,Mid-Market,West,PLN-GRW,REP-08,2025-08,2025-Q3,30,Low
+ACC-0424,Telecom Corp 0424,Telecom,Mid-Market,East,PLN-GRW,REP-07,2024-07,2024-Q3,45,High
+ACC-0425,BFSI Corp 0425,BFSI,Strategic,East,PLN-PLT,REP-07,2025-08,2025-Q3,45,Low
+ACC-0426,Retail Corp 0426,Retail & E-Com,Enterprise,South,PLN-ENT,REP-02,2025-07,2025-Q3,30,High
+ACC-0427,Manufacturing Corp 0427,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2026-06,2026-Q2,15,Low
+ACC-0428,Manufacturing Corp 0428,Manufacturing,Mid-Market,West,PLN-GRW,REP-01,2024-07,2024-Q3,15,Medium
+ACC-0429,Retail Corp 0429,Retail & E-Com,SMB,North,PLN-STR,REP-03,2025-09,2025-Q3,30,Low
+ACC-0430,Healthcare Corp 0430,Healthcare,SMB,West,PLN-STR,REP-01,2024-10,2024-Q4,30,Medium
+ACC-0431,Retail Corp 0431,Retail & E-Com,SMB,West,PLN-STR,REP-06,2025-04,2025-Q2,30,Medium
+ACC-0432,Manufacturing Corp 0432,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2024-11,2024-Q4,30,Low
+ACC-0433,Logistics Corp 0433,Logistics,SMB,West,PLN-STR,REP-01,2025-08,2025-Q3,15,Medium
+ACC-0434,BFSI Corp 0434,BFSI,Enterprise,North,PLN-ENT,REP-05,2024-08,2024-Q3,60,Low
+ACC-0435,Healthcare Corp 0435,Healthcare,SMB,South,PLN-STR,REP-04,2024-08,2024-Q3,60,Medium
+ACC-0436,Logistics Corp 0436,Logistics,Mid-Market,West,PLN-GRW,REP-08,2025-07,2025-Q3,30,Low
+ACC-0437,Healthcare Corp 0437,Healthcare,Enterprise,North,PLN-ENT,REP-05,2025-03,2025-Q1,60,Medium
+ACC-0438,Healthcare Corp 0438,Healthcare,Mid-Market,East,PLN-GRW,REP-07,2025-06,2025-Q2,60,Low
+ACC-0439,Retail Corp 0439,Retail & E-Com,SMB,East,PLN-STR,REP-07,2025-12,2025-Q4,15,Low
+ACC-0440,Logistics Corp 0440,Logistics,SMB,East,PLN-STR,REP-07,2025-01,2025-Q1,15,Low
+ACC-0441,BFSI Corp 0441,BFSI,SMB,South,PLN-STR,REP-04,2026-04,2026-Q2,30,Medium
+ACC-0442,Retail Corp 0442,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-02,2025-07,2025-Q3,45,Medium
+ACC-0443,Logistics Corp 0443,Logistics,SMB,East,PLN-STR,REP-07,2025-10,2025-Q4,30,Low
+ACC-0444,Logistics Corp 0444,Logistics,SMB,South,PLN-STR,REP-04,2024-07,2024-Q3,45,Medium
+ACC-0445,Logistics Corp 0445,Logistics,Mid-Market,North,PLN-GRW,REP-03,2025-07,2025-Q3,30,Low
+ACC-0446,Manufacturing Corp 0446,Manufacturing,Enterprise,South,PLN-ENT,REP-04,2026-02,2026-Q1,45,Low
+ACC-0447,BFSI Corp 0447,BFSI,Mid-Market,West,PLN-GRW,REP-01,2026-03,2026-Q1,45,Low
+ACC-0448,Manufacturing Corp 0448,Manufacturing,SMB,South,PLN-STR,REP-04,2026-01,2026-Q1,45,Low
+ACC-0449,Logistics Corp 0449,Logistics,Mid-Market,West,PLN-GRW,REP-01,2025-07,2025-Q3,15,Low
+ACC-0450,Manufacturing Corp 0450,Manufacturing,SMB,North,PLN-STR,REP-05,2025-08,2025-Q3,30,Low
+ACC-0451,Manufacturing Corp 0451,Manufacturing,Enterprise,South,PLN-ENT,REP-02,2025-07,2025-Q3,30,Low
+ACC-0452,Logistics Corp 0452,Logistics,Mid-Market,North,PLN-GRW,REP-03,2025-03,2025-Q1,30,Medium
+ACC-0453,Telecom Corp 0453,Telecom,Enterprise,West,PLN-ENT,REP-06,2025-08,2025-Q3,60,Medium
+ACC-0454,Healthcare Corp 0454,Healthcare,SMB,South,PLN-STR,REP-02,2026-02,2026-Q1,30,Medium
+ACC-0455,Manufacturing Corp 0455,Manufacturing,SMB,West,PLN-STR,REP-08,2025-01,2025-Q1,30,High
+ACC-0456,Manufacturing Corp 0456,Manufacturing,Mid-Market,South,PLN-GRW,REP-02,2025-07,2025-Q3,60,Medium
+ACC-0457,Healthcare Corp 0457,Healthcare,Enterprise,West,PLN-ENT,REP-01,2026-06,2026-Q2,45,Low
+ACC-0458,BFSI Corp 0458,BFSI,SMB,West,PLN-STR,REP-06,2026-01,2026-Q1,30,Low
+ACC-0459,Retail Corp 0459,Retail & E-Com,SMB,West,PLN-STR,REP-01,2025-04,2025-Q2,60,Medium
+ACC-0460,Healthcare Corp 0460,Healthcare,SMB,North,PLN-STR,REP-03,2025-10,2025-Q4,30,Low
+ACC-0461,Telecom Corp 0461,Telecom,Mid-Market,North,PLN-GRW,REP-05,2024-10,2024-Q4,45,High
+ACC-0462,Logistics Corp 0462,Logistics,Mid-Market,North,PLN-GRW,REP-05,2024-12,2024-Q4,30,Low
+ACC-0463,BFSI Corp 0463,BFSI,SMB,North,PLN-STR,REP-05,2025-02,2025-Q1,15,Low
+ACC-0464,BFSI Corp 0464,BFSI,SMB,South,PLN-STR,REP-02,2025-07,2025-Q3,45,Low
+ACC-0465,BFSI Corp 0465,BFSI,Mid-Market,North,PLN-GRW,REP-03,2026-05,2026-Q2,30,Low
+ACC-0466,Telecom Corp 0466,Telecom,SMB,South,PLN-STR,REP-04,2025-05,2025-Q2,30,Low
+ACC-0467,BFSI Corp 0467,BFSI,Strategic,West,PLN-PLT,REP-08,2026-04,2026-Q2,60,High
+ACC-0468,Manufacturing Corp 0468,Manufacturing,SMB,North,PLN-STR,REP-05,2026-06,2026-Q2,15,Low
+ACC-0469,Retail Corp 0469,Retail & E-Com,SMB,West,PLN-STR,REP-06,2026-02,2026-Q1,15,Low
+ACC-0470,Healthcare Corp 0470,Healthcare,Strategic,South,PLN-PLT,REP-02,2025-09,2025-Q3,30,Low
+ACC-0471,Retail Corp 0471,Retail & E-Com,Mid-Market,South,PLN-GRW,REP-04,2025-11,2025-Q4,60,Medium
+ACC-0472,Manufacturing Corp 0472,Manufacturing,SMB,South,PLN-STR,REP-02,2025-07,2025-Q3,30,Medium
+ACC-0473,BFSI Corp 0473,BFSI,SMB,East,PLN-STR,REP-07,2025-12,2025-Q4,30,Low
+ACC-0474,Healthcare Corp 0474,Healthcare,Mid-Market,North,PLN-GRW,REP-05,2025-05,2025-Q2,15,Low
+ACC-0475,Retail Corp 0475,Retail & E-Com,Enterprise,West,PLN-ENT,REP-08,2025-09,2025-Q3,15,Medium
+ACC-0476,Logistics Corp 0476,Logistics,SMB,West,PLN-STR,REP-08,2024-11,2024-Q4,15,High
+ACC-0477,Healthcare Corp 0477,Healthcare,Enterprise,North,PLN-ENT,REP-03,2025-01,2025-Q1,30,Low
+ACC-0478,Telecom Corp 0478,Telecom,Enterprise,West,PLN-ENT,REP-06,2025-10,2025-Q4,30,Low
+ACC-0479,Telecom Corp 0479,Telecom,SMB,West,PLN-STR,REP-06,2025-03,2025-Q1,30,High
+ACC-0480,Logistics Corp 0480,Logistics,Mid-Market,South,PLN-GRW,REP-04,2025-11,2025-Q4,60,Low

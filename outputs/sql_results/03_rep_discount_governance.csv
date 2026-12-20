@@ -1,0 +1,9 @@
+rep_id,rep_name,region,role_title,accounts_managed,avg_applied_disc_pct,unauth_discount_rate_pct,total_discount_leakage_lakhs,churned_mrr_lakhs,leakage_rank
+REP-05,Vikram Malhotra,North,Enterprise AE,70,12.79,32.86,56.92,26.23,1
+REP-03,Rohan Kulkarni,North,Mid-Market AE,64,11.21,27.74,34.91,9.22,2
+REP-07,Karthik Rao,East,Mid-Market AE,61,7.87,12.2,22.63,10.44,3
+REP-06,Ananya Verma,West,Mid-Market AE,51,10.49,23.98,21.33,22.07,4
+REP-04,Sneha Iyer,South,Strategic AM,70,8.19,9.65,19.24,9.26,5
+REP-02,Priya Nair,South,Enterprise AE,70,7.89,8.07,9.0,30.49,6
+REP-01,Aarav Mehta,West,Enterprise AE,43,9.2,15.42,8.76,9.16,7
+REP-08,Neha Sharma,West,Strategic AM,51,7.0,5.8,8.4,12.24,8

@@ -1,0 +1,5 @@
+plan_id,plan_name,target_segment,list_mrr_inr,included_api_k_units,overage_rate_per_k_inr,max_approved_discount_pct
+PLN-STR,Starter Cloud,SMB,25000.0,100,180.0,0.1
+PLN-GRW,Growth Suite,Mid-Market,75000.0,350,140.0,0.15
+PLN-ENT,Enterprise Core,Enterprise,210000.0,1200,110.0,0.18
+PLN-PLT,Enterprise Managed+,Strategic,420000.0,3000,85.0,0.2

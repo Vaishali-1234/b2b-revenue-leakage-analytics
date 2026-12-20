@@ -1,0 +1,9 @@
+rep_id,rep_name,region,role_title,discount_exception_propensity
+REP-01,Aarav Mehta,West,Enterprise AE,0.08
+REP-02,Priya Nair,South,Enterprise AE,0.06
+REP-03,Rohan Kulkarni,North,Mid-Market AE,0.24
+REP-04,Sneha Iyer,South,Strategic AM,0.05
+REP-05,Vikram Malhotra,North,Enterprise AE,0.27
+REP-06,Ananya Verma,West,Mid-Market AE,0.1
+REP-07,Karthik Rao,East,Mid-Market AE,0.14
+REP-08,Neha Sharma,West,Strategic AM,0.07

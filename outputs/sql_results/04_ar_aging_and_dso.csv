@@ -1,0 +1,21 @@
+segment,aging_bucket,invoice_count,total_billed_lakhs,avg_dso_days,avg_days_past_due,open_receivable_lakhs
+Enterprise,Current (0d),919,1805.38,35.4,0.0,154.27
+Enterprise,1-30 DPD,876,1707.33,48.0,10.9,23.3
+Enterprise,31-60 DPD,103,188.62,81.2,41.0,7.6
+Enterprise,61-90 DPD,12,20.57,106.3,68.8,0.0
+Enterprise,90+ DPD,1,1.85,157.0,97.0,0.0
+Mid-Market,Current (0d),1266,916.99,32.1,0.0,64.27
+Mid-Market,1-30 DPD,1194,857.63,43.8,10.2,9.72
+Mid-Market,31-60 DPD,122,85.9,75.0,39.9,2.7
+Mid-Market,61-90 DPD,21,14.85,109.9,73.4,0.69
+Mid-Market,90+ DPD,2,1.23,134.0,104.0,0.0
+SMB,Current (0d),919,228.91,31.0,0.0,15.92
+SMB,1-30 DPD,1015,247.03,44.2,10.5,0.94
+SMB,31-60 DPD,109,25.76,74.4,40.6,0.24
+SMB,61-90 DPD,15,3.37,101.7,69.7,0.0
+SMB,90+ DPD,5,1.09,136.8,112.8,0.0
+Strategic,Current (0d),369,1428.58,32.8,0.0,94.78
+Strategic,1-30 DPD,375,1427.36,43.7,10.4,15.37
+Strategic,31-60 DPD,44,160.96,72.1,40.0,4.17
+Strategic,61-90 DPD,11,40.35,116.6,73.0,0.0
+Strategic,90+ DPD,3,11.28,129.3,94.3,0.0
